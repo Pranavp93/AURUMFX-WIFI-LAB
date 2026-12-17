@@ -18,3 +18,4 @@ reports/
 
 # VS Code settings
 .vscode/
+.venv-kali/
