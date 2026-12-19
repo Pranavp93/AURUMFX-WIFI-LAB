@@ -19,3 +19,12 @@ reports/
 # VS Code settings
 .vscode/
 .venv-kali/
+
+# Local backup and review files
+README.backup.md
+app.py.backup
+hboard_review.txt
+cloud/app.py.before_live_backup
+
+supabase_login.py
+supabase_test.py

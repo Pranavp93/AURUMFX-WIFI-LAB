@@ -1,6 +1,6 @@
 # AURUMFX PRO – Network Security Monitoring Lab
 
-A beginner-friendly Python network security monitoring and learning project running on Windows and Kali Linux WSL2, with a Streamlit Cloud dashboard and Supabase backend.
+A beginner-friendly Python network security monitoring and learning project running on Windows and Kali Linux WSL2, with a deployable Streamlit Cloud dashboard and Supabase backend.
 
 AURUMFX PRO provides local network information, Wi-Fi analysis, basic connectivity checks, report management, and authenticated live monitoring.
 
@@ -18,7 +18,7 @@ AURUMFX PRO provides local network information, Wi-Fi analysis, basic connectivi
 
 ### Cloud Live Monitoring
 - Supabase email/password authentication
-- Secure authenticated data uploads
+- Authenticated data uploads
 - Live connectivity status from the local monitoring computer
 - Streamlit Community Cloud dashboard
 - Latest monitoring record and timestamp
@@ -318,3 +318,21 @@ Protect account credentials and API keys. Keep private configuration files outsi
 **Cloud Dashboard:** Streamlit Community Cloud
 **Database and Authentication:** Supabase
 **Local Environment:** Windows / Kali Linux WSL2
+
+## Security Verification Status
+
+The following checks have been performed:
+
+- Python compilation and dependency checks.
+- Supabase email/password authentication test.
+- Authenticated monitoring data upload and retrieval.
+- Row Level Security configuration and INSERT/SELECT policy review.
+- Git ignore and selected secret-pattern checks.
+
+The following verification remains pending:
+
+- Two-user Row Level Security isolation testing.
+- Independent production security assessment.
+- Comprehensive secret scanning.
+
+RLS policies have been reviewed, but cross-user data isolation has not yet been independently tested. Do not treat this project as production security-certified.
